@@ -1,0 +1,46 @@
+
+import SwiftUI
+
+@main
+struct TKHAApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
+
+struct ContentView: View {
+    var body: some View {
+        ZStack {
+            Color(red: 0.95, green: 0.99, blue: 0.98)
+                .ignoresSafeArea()
+
+            VStack(spacing: 25) {
+                Text("TKHA")
+                    .font(.largeTitle.bold())
+                    .foregroundColor(.teal)
+
+                Spacer()
+
+                Text("TKHA")
+                    .font(.system(size: 50, weight: .black))
+                    .foregroundColor(.teal)
+
+                Text("Welcome to TKHA")
+                    .font(.title2.bold())
+                    .foregroundColor(.teal)
+
+                Text("Your own little space.")
+                    .foregroundColor(.gray)
+
+                Spacer()
+
+                Text("VERSION 1.0.0")
+                    .font(.caption)
+                    .foregroundColor(.gray)
+            }
+            .padding(30)
+        }
+    }
+}
